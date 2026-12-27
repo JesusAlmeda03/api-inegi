@@ -10,11 +10,13 @@
     <style>
         :root {
             --sidebar-width: 264px;
-            --ink: #172b4d;
-            --muted: #68778d;
+            --ink: #343a40;
+            --muted: #6c757d;
             --surface: #ffffff;
-            --canvas: #f5f7fb;
-            --brand: #1267a5;
+            --canvas: #f4f4f5;
+            --brand: #b4232f;
+            --bs-primary: #b4232f;
+            --bs-primary-rgb: 180, 35, 47;
         }
 
         body {
@@ -27,7 +29,7 @@
             --bs-offcanvas-width: var(--sidebar-width);
             width: var(--sidebar-width);
             background: var(--surface);
-            border-right: 1px solid #e8edf3;
+            border-right: 1px solid #e1e2e4;
         }
 
         .brand-mark {
@@ -36,7 +38,7 @@
             height: 42px;
             place-items: center;
             border-radius: 12px;
-            background: #e8f3fb;
+            background: #fbeaec;
             color: var(--brand);
             font-size: 1.35rem;
         }
@@ -47,18 +49,18 @@
             gap: .85rem;
             padding: .75rem .9rem;
             border-radius: .65rem;
-            color: #53647b;
+            color: #5c636a;
             font-weight: 500;
             text-decoration: none;
         }
 
         .sidebar-link:hover {
-            background: #f3f7fa;
+            background: #f1f1f2;
             color: var(--brand);
         }
 
         .sidebar-link.active {
-            background: #eaf4fb;
+            background: #fbeaec;
             color: var(--brand);
             font-weight: 600;
         }
@@ -74,7 +76,7 @@
         .topbar {
             min-height: 72px;
             background: var(--surface);
-            border-bottom: 1px solid #e8edf3;
+            border-bottom: 1px solid #e1e2e4;
         }
 
         .page-content {
@@ -88,7 +90,7 @@
         .welcome-card {
             overflow: hidden;
             border: 0;
-            background: linear-gradient(115deg, #0d5f98, #2789bf);
+            background: linear-gradient(115deg, #92202a, #c93c48);
             color: #fff;
         }
 
@@ -104,7 +106,7 @@
         }
 
         .section-card {
-            border: 1px solid #e8edf3;
+            border: 1px solid #e1e2e4;
             transition: transform .15s ease, box-shadow .15s ease;
         }
 
@@ -119,7 +121,7 @@
             height: 44px;
             place-items: center;
             border-radius: 12px;
-            background: #eaf4fb;
+            background: #fbeaec;
             color: var(--brand);
             font-size: 1.2rem;
         }
